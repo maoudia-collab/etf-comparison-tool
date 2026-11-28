@@ -3,7 +3,7 @@
 An interactive web app for comparing exchange-traded funds and building a portfolio from them,
 written in Python with Streamlit.
 
-**Live app:** https://etf-tool-rgrpuywf3xszjkt3pru4tg.streamlit.app
+**Live app:** https://etf-tool-analyzer.streamlit.app
 
 ![App screenshot](screenshot.png)
 
