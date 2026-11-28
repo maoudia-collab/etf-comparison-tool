@@ -3,8 +3,9 @@
 An interactive web app for comparing exchange-traded funds and building a portfolio from them,
 written in Python with Streamlit.
 
-<!-- After deploying, replace with your live link:  **Live app:** https://your-app.streamlit.app -->
-<!-- Add a screenshot:  ![App screenshot](docs/screenshot.png) -->
+**Live app:** https://your-app-name.streamlit.app
+
+![App screenshot](screenshot.png)
 
 ## What it does
 
